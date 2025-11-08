@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "empty-state",
+      "description": "An illustration of a person looking at a map with photo pins, symbolizing an empty gallery.",
+      "imageUrl": "https://images.unsplash.com/photo-1744056360538-51821f1b19b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXAlMjBpbGx1c3RyYXRpb258ZW58MHx8fHwxNzYyNTM2NjI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "map illustration"
+    }
+  ]
 }
