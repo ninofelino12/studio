@@ -202,11 +202,11 @@ export function AddPhotoDialog() {
                 <div className="grid grid-cols-2 gap-4">
                   <div className="space-y-2">
                     <Label htmlFor="lat">Latitude</Label>
-                    <Input id="lat" type="number" placeholder="-34.6037" value={simulatedLat} onChange={(e) => setSimulatedLat(e.target.value)} />
+                    <Input id="lat" type="number" placeholder="48.8584" value={simulatedLat} onChange={(e) => setSimulatedLat(e.target.value)} />
                   </div>
                   <div className="space-y-2">
                     <Label htmlFor="lng">Longitude</Label>
-                    <Input id="lng" type="number" placeholder="-58.3816" value={simulatedLng} onChange={(e) => setSimulatedLng(e.target.value)} />
+                    <Input id="lng" type="number" placeholder="2.2945" value={simulatedLng} onChange={(e) => setSimulatedLng(e.target.value)} />
                   </div>
                 </div>
               </div>
